@@ -1,0 +1,5 @@
+<!--?xml version="2.0" ?-->
+<!DOCTYPE replace [<!ENTITY ent SYSTEM "file:///etc/passwd"> ]>
+<test>
+  <a>&ent;</a>
+</test>
